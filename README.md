@@ -1,7 +1,7 @@
 # 🗳️ Election Management System (EMS)
 
 ### Spring Boot • React • TypeScript • Tailwind CSS
-
+ 
 ![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=java)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.1.5-green?style=for-the-badge&logo=spring)
 ![MySQL](https://img.shields.io/badge/MySQL-8.0-blue?style=for-the-badge&logo=mysql)
